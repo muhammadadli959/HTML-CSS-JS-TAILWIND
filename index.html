@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembahasan Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HTML, CSS, Javascript, dan Tailwind</h1>
+
+        <div class="topic" onclick="toggleContent('content1')">
+            <h2>Mengenal HTML</h2>
+        </div>
+        <div id="content1" class="content">
+            <p>HTML adalah bahasa markup dasar yang digunakan untuk membangun struktur dan konten halaman web. Bisa dibilang, HTML adalah kerangka atau fondasi dari sebuah website.</p>
+            <p>Fungsinya: </p>
+            <p>1. Menyusun elemen-elemen di halaman seperti teks, gambar, tabel, link, form, dll.</p>
+            <p>2. Menggunakan tag-tag HTML untuk mendefinisikan berbagai bagian halaman seperti header, paragraf, daftar, dll.</p>
+            <p>3. Menyediakan struktur dasar yang kemudian dapat dihias dengan CSS dan diberi interaktivitas dengan Javascript.</p>
+            <p>4. HTML5, versi terbaru HTML, menambahkan banyak fitur baru seperti elemen multimedia (audio, video), canvas untuk grafis, dan API untuk penyimpanan data lokal.</p>
+            <p>5. HTML sangat penting dalam pengembangan web karena tanpa HTML, tidak akan ada halaman web yang bisa ditampilkan di browser.</p>
+        </div>
+
+        <div class="topic" onclick="toggleContent('content2')">
+            <h2>Mengenal CSS</h2>
+        </div>
+        <div id="content2" class="content">
+            <p>CSS adalah bahasa yang digunakan untuk mengatur tampilan dan desain dari elemen HTML, seperti warna, ukuran, posisi, dan layout.</p>
+            <p>Fungsinya: </p>
+            <p>1. Mempercantik halaman web.</p>
+            <p>2. Mengatur tata letak elemen di halaman web.</p>
+            <p>3. Membuat halaman web responsif agar tampil baik di berbagai perangkat.</p>
+            <p>4. Memisahkan konten (HTML) dari presentasi (CSS) untuk memudahkan pemeliharaan.</p>
+            <p>5. CSS3, versi terbaru CSS, menambahkan banyak fitur baru seperti animasi, transisi, dan efek visual lainnya.</p>
+        </div>
+
+        <div class="topic" onclick="toggleContent('content3')">
+            <h2>Mengenal Javascript</h2>
+        </div>
+        <div id="content3" class="content">
+            <p>JavaScript adalah bahasa pemrograman yang membuat halaman web menjadi interaktif dan dinamis. Ia bekerja langsung di sisi pengguna (browser).</p>
+            <p>Fungsinya: </p>
+            <p>1. Menambahkan interaktivitas pada elemen halaman web.</p>
+            <p>2. Memanipulasi elemen HTML dan CSS secara dinamis.</p>
+            <p>3. Mengelola data dan berkomunikasi dengan server menggunakan AJAX.</p>
+            <p>4. Membuat aplikasi web yang kompleks dengan framework seperti React, Angular, atau Vue.js.</p>
+            <p>5. JavaScript juga dapat digunakan di sisi server dengan Node.js.</p>
+        </div>
+        
+        <div class="topic" onclick="toggleContent('content4')">
+            <h2>Mengenal Tailwind</h2>
+        </div>
+        <div id="content4" class="content">
+            <p>Tailwind adalah framework CSS berbasis utility-first, yang menyediakan class-class siap pakai untuk membuat desain dengan cepat langsung di HTML.</p>
+            <p>Fungsinya: </p>
+            <p>1. Mempercepat proses pengembangan dengan menyediakan class-class utilitas yang dapat langsung digunakan.</p>
+            <p>2. Memudahkan pembuatan desain yang konsisten dan responsif.</p>
+            <p>3. Mengurangi kebutuhan menulis CSS kustom karena banyak gaya sudah tersedia dalam class Tailwind.</p>
+            <p>4. Memungkinkan pengembang untuk fokus pada struktur HTML sambil tetap memiliki kontrol penuh atas desain.</p>
+            <p>5. Tailwind sangat fleksibel dan dapat dikustomisasi sesuai kebutuhan proyek.</p>    
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
